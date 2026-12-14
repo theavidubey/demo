@@ -1,0 +1,73 @@
+export const tracks = [
+  {
+    id: 1,
+    title: 'Midnight City',
+    artist: 'M83',
+    album: 'Hurry Up, We’re Dreaming',
+    duration: '4:03',
+    cover: 'https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=720&q=85',
+    audio: 'https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3',
+    color: '#bf8cff',
+  },
+  {
+    id: 2,
+    title: 'Afterglow',
+    artist: 'NOVA',
+    album: 'Soft Focus',
+    duration: '3:42',
+    cover: 'https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=720&q=85',
+    audio: 'https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3',
+    color: '#f3a77e',
+  },
+  {
+    id: 3,
+    title: 'Blue Hour',
+    artist: 'The Paper Kites',
+    album: 'On the Train Ride Home',
+    duration: '3:58',
+    cover: 'https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=720&q=85',
+    audio: 'https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3',
+    color: '#79b9dc',
+  },
+  {
+    id: 4,
+    title: 'Weightless',
+    artist: 'Arlo Parks',
+    album: 'Collapsed in Sunbeams',
+    duration: '3:21',
+    cover: 'https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=720&q=85',
+    audio: 'https://www.soundhelix.com/examples/mp3/SoundHelix-Song-4.mp3',
+    color: '#e7a5b9',
+  },
+  {
+    id: 5,
+    title: 'Golden',
+    artist: 'Jungle',
+    album: 'Volcano',
+    duration: '3:37',
+    cover: 'https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=720&q=85',
+    audio: 'https://www.soundhelix.com/examples/mp3/SoundHelix-Song-5.mp3',
+    color: '#e8bd75',
+  },
+];
+
+export const playlists = [
+  {
+    title: 'Night Drive',
+    subtitle: 'For the long way home',
+    image: 'https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=900&q=85',
+    tag: 'MOOD',
+  },
+  {
+    title: 'Slow Sundays',
+    subtitle: 'Take it easy today',
+    image: 'https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=900&q=85',
+    tag: 'CHILL',
+  },
+  {
+    title: 'New Frequencies',
+    subtitle: 'Fresh sounds, on repeat',
+    image: 'https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=900&q=85',
+    tag: 'DISCOVER',
+  },
+];
